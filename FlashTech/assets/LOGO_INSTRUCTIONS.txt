@@ -1,0 +1,1 @@
+FlashTech logo asset used by the header, footer, and compact round phone-screen badge. Replace flashtech-logo.png with your original high-resolution logo if you have it.

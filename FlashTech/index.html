@@ -1,0 +1,160 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>FlashTech | Login & Sign Up</title>
+
+<link rel="icon" type="image/png" href="assets/flashtech-logo.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="animations.css">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main class="shell">
+
+<header>
+  <a class="logo" href="#" aria-label="FlashTech">
+    <img src="assets/flashtech-logo.png" alt="FlashTech Logo" class="brand-logo">
+  </a>
+  <small>YOUR MOBILE TECH SPACE</small>
+</header>
+
+<section class="layout">
+
+<div class="intro">
+
+  <label>✦ &nbsp; LEARN · FIX · EXPLORE</label>
+
+  <!-- UPDATED HEADING -->
+  <h1>
+    FIX YOUR MOBILE<br>
+    <em>FROM ANY</em><br>
+    ISSUES.
+  </h1>
+
+  <p>
+    Learn mobile software skills, explore helpful tutorials,
+    and make technology easier to understand.
+  </p>
+
+  <div class="points">
+
+    <div>
+      <i>01</i>
+      <span>
+        <b>Practical tutorials</b>
+        <small>Simple guides for everyday tech</small>
+      </span>
+    </div>
+
+    <div>
+      <i>02</i>
+      <span>
+        <b>Your learning space</b>
+        <small>Keep your learning journey together</small>
+      </span>
+    </div>
+
+  </div>
+
+</div>
+
+<section class="card">
+
+  <div class="symbol">
+    <img src="assets/flashtech-logo.png" alt="FlashTech Logo" class="login-logo">
+  </div>
+
+  <small class="overline">WELCOME TO FLASHTECH</small>
+
+  <h2 id="heading">Welcome back</h2>
+
+  <p id="subheading">Sign in to continue your journey.</p>
+
+  <div class="tabs">
+    <button class="tab active" id="loginTab">Login</button>
+    <button class="tab" id="signupTab">Sign Up</button>
+    <span id="slider"></span>
+  </div>
+
+  <form id="form">
+
+    <label id="nameWrap" hidden>
+      Full name
+      <input id="name" placeholder="Enter your name">
+    </label>
+
+    <label>
+      Email address
+      <input id="email" type="email" placeholder="you@example.com" required>
+    </label>
+
+    <label>
+      Password
+      <div class="pass">
+        <input id="password" type="password"
+          placeholder="At least 6 characters"
+          minlength="6" required>
+        <button type="button" id="show">SHOW</button>
+      </div>
+    </label>
+
+    <div class="meta" id="meta">
+      <label class="check">
+        <input type="checkbox" id="remember">
+        Remember me
+      </label>
+
+      <a href="#" id="forgot">Forgot password?</a>
+    </div>
+
+    <p id="message" aria-live="polite"></p>
+
+    <button class="primary" type="submit">
+      <span id="submitText">Login to FlashTech</span>
+      <b>↗</b>
+    </button>
+
+  </form>
+
+  <div class="or">
+    <span></span>
+    OR CONTINUE WITH
+    <span></span>
+  </div>
+
+  <button class="google" id="google">
+    <b>G</b> Continue with Google
+  </button>
+
+  <p class="switch" id="switchText">
+    New to FlashTech?
+    <button id="switch" type="button">Create an account</button>
+  </p>
+
+  <small class="terms">
+    By continuing, you agree to our Terms and Privacy Policy.
+  </small>
+
+</section>
+
+</section>
+
+<footer>
+  © 2026 FLASHTECH
+  <span>LEARN SOMETHING NEW EVERY DAY ✦</span>
+</footer>
+
+</main>
+
+<script src="animations.js" defer></script>
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
