@@ -1,8 +1,0 @@
-ADD YOUR FIRST VIDEO
-
-Copy your MP4 video into this folder and name it exactly:
-first-tutorial.mp4
-
-The website player is already connected to videos/first-tutorial.mp4.
-For another filename, update the <source src> in home.html.
-Use a video file you own or have permission to publish.
